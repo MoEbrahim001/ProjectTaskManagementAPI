@@ -92,7 +92,7 @@ dotnet ef database update -p ProjectTaskManagement.Infrastructure -s ProjectTask
 1. Clone the repository.
 
 ```bash
-git clone [repository-link]
+git clone https://github.com/MoEbrahim001/ProjectTaskManagementAPI.git
 ```
 
 2. Navigate to the project folder.
